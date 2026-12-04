@@ -1,0 +1,128 @@
+/*
+	CSS Rules
+		selector {
+			property: value;
+		}
+
+
+*/
+
+/* Universal Selector */
+/* * - used to target all elements  */
+
+* {
+	font-family: "Courier New", monospace;
+	/*CSS Reset */
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+
+}
+
+
+/* Type Selector */
+/* <h1> - used to target elements with a specified type/tag */
+
+h1 {
+	font-family: "Tahoma", sans-serif;
+}
+
+body {
+	background-color: skyblue;
+/*	background-image: url(https://c4.wallpaperflare.com/wallpaper/43/1003/707/anime-your-name-kimi-no-na-wa-mitsuha-miyamizu-wallpaper-preview.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;*/
+}
+
+section {
+	text-align: center;
+}
+
+/* Class Selector 
+	- To use a class selector, add a period before the name of the target class
+	
+	.className {}
+
+*/
+
+.nav-link {
+	font-size: 18px;
+}
+
+nav {
+	background-color: white;
+	text-align: center;
+	/*padding - property that allows us to add a space within an element*/
+	padding: 15px;
+
+}
+
+.title {
+	/*color: green;*/
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+/*ID Selector*/
+/* To use an id selector, add a hash or pound sign before the name of the target class
+
+	#idName {}
+ */
+
+#hello {
+	color: black;
+	font-size: 2rem;
+}
+
+#logo {
+	height: 300px;
+	width: 300px;
+	border-radius: 150px;
+	margin-top: 2rem;
+	margin-bottom: 2rem;
+}
+
+a {
+	text-decoration: none;
+}
+
+
+.modules-card {
+	height: 350px;
+	width: 800px;
+	padding: 20px;
+	border: 2px solid black;
+	background-color: white;
+	margin-top: 30px;
+	margin-bottom: 30px;
+	text-align: center;
+	border-radius: 10px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/*	Without border-box
+	Border and padding is added on top of total width
+	1px left border + 50px left padding + 50px right padding, 150px width + 1px right padding = 252 px
+	
+	With border box
+	Border and padding is included in the total width
+	1px left border + 50px left padding + 48px width + 1px right border + 50 px right padding = 150px
+
+
+*/
+#modules {
+	margin-top: 30px;
+	margin-bottom: 30px;
+}
+
+#moduleHeader {
+	margin-top: 30px;
+}
+
+.module-image {
+	height: 200px;
+	width: 200px;
+}
+
